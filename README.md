@@ -1,0 +1,26 @@
+SERVEUR & JUKEBOX STUDIODW12
+Jukebox Public (Internet)       : https://studiodw12.com
+- Page de Soutien Ko-fi           : https://ko-fi.com
+- Certification Publique SHA-256 & GitHub
+- protégés et horodatés sur GitHub
+- VIP1 (1 EUR) : 1h d ecoute + 1 telechargement
+- VIP3 (3 EUR) : 3h d ecoute + 3 telechargements
+- VIP5 (5 EUR) : 5h d ecoute + 5 telechargements
+- COMMANDES WEBRADIO SERVEUR
+- radio-serveur
+- SURVEILLANCE MATERIELLE & SECURITE
+- Indicateur Charge RÃ©seau en direct
+- Lecture musicale
+- TÃ©lÃ©chargement
+- Mise Ã  jour automatique
+- Stockage local
+- Platine Vinyle 45T
+- Horloge & Fuseau Horaire
+- Surveillance & Alertes 24h/24
+- Registre Empreintes Audio & SHA-256
+- Export morceaux avec empreintes
+- CERTIFICATION AUDIO SHA-256 & GITHUB
+- mp3, .wav, .flac, .ogg, .m4a, .mp4, .mkv, .ts
+- Automatisation Cron
+- Micro-service API
+- Sauvegarde complÃ¨te H24 7/7
